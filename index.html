@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MarocTransfer – Transport Touristique de Luxe</title>
+  <meta name="description" content="Transport touristique de luxe au Maroc. Transferts aéroport, circuits, excursions. Disponible 24h/24 partout au Maroc." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <div class="container">
+      <a href="#" class="logo">
+        <span class="logo-icon">🚗</span>
+        <span class="logo-text">Maroc<strong>Transfer</strong></span>
+      </a>
+      <nav class="nav" id="nav">
+        <ul class="nav-list">
+          <li><a href="#accueil" class="nav-link">Accueil</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#flotte" class="nav-link">Notre Flotte</a></li>
+          <li><a href="#destinations" class="nav-link">Destinations</a></li>
+          <li><a href="#avis" class="nav-link">Avis</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="https://wa.me/212600000000" class="btn btn-whatsapp" target="_blank">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        WhatsApp
+      </a>
+      <button class="burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="accueil">
+    <div class="hero-bg">
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="container hero-content">
+      <div class="hero-badge">✦ Service Premium 24h/24</div>
+      <h1 class="hero-title">
+        Voyagez au Maroc<br/>
+        <span class="hero-highlight">avec Élégance & Confort</span>
+      </h1>
+      <p class="hero-subtitle">
+        Transferts aéroport, circuits touristiques, excursions privées.<br/>
+        Des chauffeurs professionnels à votre service partout au Maroc.
+      </p>
+      <!-- Booking Form -->
+      <div class="booking-card">
+        <div class="booking-tabs">
+          <button class="tab-btn active" data-tab="transfer">Transfert</button>
+          <button class="tab-btn" data-tab="circuit">Circuit</button>
+          <button class="tab-btn" data-tab="excursion">Excursion</button>
+        </div>
+        <form class="booking-form" id="bookingForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Départ</label>
+              <input type="text" placeholder="Ville ou aéroport..." />
+            </div>
+            <div class="form-group">
+              <label>Destination</label>
+              <input type="text" placeholder="Ville ou hôtel..." />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Date</label>
+              <input type="date" />
+            </div>
+            <div class="form-group">
+              <label>Passagers</label>
+              <select>
+                <option>1 passager</option>
+                <option>2 passagers</option>
+                <option>3 passagers</option>
+                <option>4 passagers</option>
+                <option>5+ passagers</option>
+              </select>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            Demander un devis gratuit →
+          </button>
+        </form>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Découvrir</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ===== STATS ===== -->
+  <section class="stats">
+    <div class="container stats-grid">
+      <div class="stat-item">
+        <div class="stat-number" data-target="5000">0</div>
+        <div class="stat-label">Clients satisfaits</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-target="120">0</div>
+        <div class="stat-label">Villes desservies</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-target="8">0</div>
+        <div class="stat-label">Années d'expérience</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-target="98">0</div>
+        <div class="stat-label">% de satisfaction</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Nos Services</div>
+        <h2 class="section-title">Ce que nous offrons</h2>
+        <p class="section-desc">Des solutions de transport adaptées à chaque besoin, avec confort et professionnalisme.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">✈️</div>
+          <h3>Transfert Aéroport</h3>
+          <p>Accueil personnalisé, suivi des vols en temps réel. Nous vous attendons même en cas de retard.</p>
+          <ul class="service-features">
+            <li>✓ Suivi de vol en temps réel</li>
+            <li>✓ Panneau d'accueil nominatif</li>
+            <li>✓ Aide aux bagages</li>
+          </ul>
+          <a href="#contact" class="service-link">Réserver →</a>
+        </div>
+        <div class="service-card featured">
+          <div class="service-badge">Populaire</div>
+          <div class="service-icon">🗺️</div>
+          <h3>Circuits Touristiques</h3>
+          <p>Explorez les plus beaux sites du Maroc avec un chauffeur-guide expérimenté et passionné.</p>
+          <ul class="service-features">
+            <li>✓ Circuits personnalisés</li>
+            <li>✓ Chauffeur bilingue</li>
+            <li>✓ Itinéraire flexible</li>
+          </ul>
+          <a href="#contact" class="service-link">Réserver →</a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🏖️</div>
+          <h3>Excursions Privées</h3>
+          <p>Journées d'excursion vers le désert, les cascades, les villes impériales et bien plus encore.</p>
+          <ul class="service-features">
+            <li>✓ Sahara & dunes</li>
+            <li>✓ Cascades d'Ouzoud</li>
+            <li>✓ Villes impériales</li>
+          </ul>
+          <a href="#contact" class="service-link">Réserver →</a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🏢</div>
+          <h3>Transport Entreprise</h3>
+          <p>Solutions de mobilité pour les professionnels : séminaires, conférences, délégations.</p>
+          <ul class="service-features">
+            <li>✓ Facturation entreprise</li>
+            <li>✓ Flotte disponible 24h/24</li>
+            <li>✓ Contrats sur mesure</li>
+          </ul>
+          <a href="#contact" class="service-link">Réserver →</a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">💒</div>
+          <h3>Mariages & Événements</h3>
+          <p>Transport élégant pour vos événements spéciaux. Véhicules décorés sur demande.</p>
+          <ul class="service-features">
+            <li>✓ Décoration incluse</li>
+            <li>✓ Coordination d'événement</li>
+            <li>✓ Plusieurs véhicules</li>
+          </ul>
+          <a href="#contact" class="service-link">Réserver →</a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🚌</div>
+          <h3>Groupes & Agences</h3>
+          <p>Capacité pour grands groupes avec minibus et bus de tourisme. Tarifs agences disponibles.</p>
+          <ul class="service-features">
+            <li>✓ Jusqu'à 50 personnes</li>
+            <li>✓ Tarifs groupes</li>
+            <li>✓ Partenariat agences</li>
+          </ul>
+          <a href="#contact" class="service-link">Réserver →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FLOTTE ===== -->
+  <section class="flotte section" id="flotte">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Notre Flotte</div>
+        <h2 class="section-title">Des véhicules de qualité</h2>
+        <p class="section-desc">Flotte récente, climatisée et régulièrement entretenue pour votre confort et sécurité.</p>
+      </div>
+      <div class="flotte-grid">
+        <div class="vehicle-card">
+          <div class="vehicle-img vehicle-sedan">
+            <div class="vehicle-emoji">🚗</div>
+          </div>
+          <div class="vehicle-info">
+            <h3>Berline de Luxe</h3>
+            <div class="vehicle-specs">
+              <span>👤 1–4 passagers</span>
+              <span>🧳 3 bagages</span>
+              <span>❄️ Climatisée</span>
+            </div>
+            <p>Mercedes Classe E, BMW Série 5 ou équivalent. Idéal pour transferts VIP.</p>
+            <a href="#contact" class="btn btn-outline">Réserver</a>
+          </div>
+        </div>
+        <div class="vehicle-card">
+          <div class="vehicle-img vehicle-suv">
+            <div class="vehicle-emoji">🚙</div>
+          </div>
+          <div class="vehicle-info">
+            <h3>SUV Premium</h3>
+            <div class="vehicle-specs">
+              <span>👤 1–6 passagers</span>
+              <span>🧳 5 bagages</span>
+              <span>❄️ Climatisée</span>
+            </div>
+            <p>Toyota Land Cruiser ou équivalent. Parfait pour les pistes et le désert.</p>
+            <a href="#contact" class="btn btn-outline">Réserver</a>
+          </div>
+        </div>
+        <div class="vehicle-card">
+          <div class="vehicle-img vehicle-van">
+            <div class="vehicle-emoji">🚐</div>
+          </div>
+          <div class="vehicle-info">
+            <h3>Minibus</h3>
+            <div class="vehicle-specs">
+              <span>👤 7–16 passagers</span>
+              <span>🧳 Grande soute</span>
+              <span>❄️ Climatisée</span>
+            </div>
+            <p>Mercedes Sprinter équipé. Idéal pour familles, groupes et agences.</p>
+            <a href="#contact" class="btn btn-outline">Réserver</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DESTINATIONS ===== -->
+  <section class="destinations section" id="destinations">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Destinations</div>
+        <h2 class="section-title">Explorez le Maroc avec nous</h2>
+        <p class="section-desc">Des villes impériales au désert du Sahara, nous vous emmenons partout.</p>
+      </div>
+      <div class="dest-grid">
+        <div class="dest-card dest-marrakech">
+          <div class="dest-overlay">
+            <h3>Marrakech</h3>
+            <p>La ville rouge</p>
+            <a href="#contact" class="dest-btn">Explorer →</a>
+          </div>
+        </div>
+        <div class="dest-card dest-fes">
+          <div class="dest-overlay">
+            <h3>Fès</h3>
+            <p>La médina millénaire</p>
+            <a href="#contact" class="dest-btn">Explorer →</a>
+          </div>
+        </div>
+        <div class="dest-card dest-sahara">
+          <div class="dest-overlay">
+            <h3>Sahara</h3>
+            <p>Les dunes d'Erg Chebbi</p>
+            <a href="#contact" class="dest-btn">Explorer →</a>
+          </div>
+        </div>
+        <div class="dest-card dest-chefchaouen">
+          <div class="dest-overlay">
+            <h3>Chefchaouen</h3>
+            <p>La perle bleue du Rif</p>
+            <a href="#contact" class="dest-btn">Explorer →</a>
+          </div>
+        </div>
+        <div class="dest-card dest-agadir">
+          <div class="dest-overlay">
+            <h3>Agadir</h3>
+            <p>La plage du Souss</p>
+            <a href="#contact" class="dest-btn">Explorer →</a>
+          </div>
+        </div>
+        <div class="dest-card dest-essaouira">
+          <div class="dest-overlay">
+            <h3>Essaouira</h3>
+            <p>La cité des alizés</p>
+            <a href="#contact" class="dest-btn">Explorer →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY US ===== -->
+  <section class="why-us section">
+    <div class="container why-us-inner">
+      <div class="why-us-text">
+        <div class="section-tag">Pourquoi nous choisir ?</div>
+        <h2 class="section-title">Votre confort,<br/>notre priorité</h2>
+        <p>Nous offrons une expérience de transport haut de gamme avec des chauffeurs professionnels, des véhicules récents et un service client disponible à toute heure.</p>
+        <div class="why-points">
+          <div class="why-point">
+            <div class="why-icon">⏱️</div>
+            <div>
+              <h4>Ponctualité garantie</h4>
+              <p>Nous gérons le temps pour vous. Jamais en retard.</p>
+            </div>
+          </div>
+          <div class="why-point">
+            <div class="why-icon">🔒</div>
+            <div>
+              <h4>Sécurité & fiabilité</h4>
+              <p>Chauffeurs vérifiés, véhicules assurés et entretenus.</p>
+            </div>
+          </div>
+          <div class="why-point">
+            <div class="why-icon">💰</div>
+            <div>
+              <h4>Prix transparents</h4>
+              <p>Aucun frais caché. Devis gratuit avant confirmation.</p>
+            </div>
+          </div>
+          <div class="why-point">
+            <div class="why-icon">🌐</div>
+            <div>
+              <h4>Multilingue</h4>
+              <p>Chauffeurs parlant arabe, français, anglais et espagnol.</p>
+            </div>
+          </div>
+        </div>
+        <a href="#contact" class="btn btn-primary">Réserver maintenant →</a>
+      </div>
+      <div class="why-us-visual">
+        <div class="visual-card vc1">
+          <div class="vc-icon">⭐⭐⭐⭐⭐</div>
+          <p>"Service exceptionnel, chauffeur très professionnel !"</p>
+          <span>— Sophie M., Paris</span>
+        </div>
+        <div class="visual-card vc2">
+          <div class="vc-number">4.9/5</div>
+          <div class="vc-sub">Note moyenne client</div>
+        </div>
+        <div class="visual-card vc3">
+          <div class="vc-icon">🏆</div>
+          <p>Meilleur service transport touristique Maroc 2024</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== AVIS ===== -->
+  <section class="avis section" id="avis">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Témoignages</div>
+        <h2 class="section-title">Ce que disent nos clients</h2>
+      </div>
+      <div class="avis-grid">
+        <div class="avis-card">
+          <div class="stars">★★★★★</div>
+          <p>"Transfer de Marrakech à Essaouira parfait. Le chauffeur était ponctuel, très sympa et connait bien la région. Je recommande vivement !"</p>
+          <div class="avis-author">
+            <div class="author-avatar">JD</div>
+            <div>
+              <strong>Jean Dupont</strong>
+              <span>France 🇫🇷</span>
+            </div>
+          </div>
+        </div>
+        <div class="avis-card">
+          <div class="stars">★★★★★</div>
+          <p>"Amazing service! We did a 3-day desert tour and it was incredible. The driver was knowledgeable, kind, and made our trip unforgettable."</p>
+          <div class="avis-author">
+            <div class="author-avatar">SM</div>
+            <div>
+              <strong>Sarah Mitchell</strong>
+              <span>United Kingdom 🇬🇧</span>
+            </div>
+          </div>
+        </div>
+        <div class="avis-card">
+          <div class="stars">★★★★★</div>
+          <p>"Muy profesionales. Nos recogieron en el aeropuerto y nos llevaron por las principales ciudades de Marruecos. Precio justo y servicio de primera."</p>
+          <div class="avis-author">
+            <div class="author-avatar">MG</div>
+            <div>
+              <strong>María García</strong>
+              <span>España 🇪🇸</span>
+            </div>
+          </div>
+        </div>
+        <div class="avis-card">
+          <div class="stars">★★★★★</div>
+          <p>"خدمة ممتازة، سائق محترف وودود. استمتعنا بجولة رائعة في المغرب. شكراً جزيلاً وننصح الجميع بهذه الخدمة!"</p>
+          <div class="avis-author">
+            <div class="author-avatar">اح</div>
+            <div>
+              <strong>أحمد الحسيني</strong>
+              <span>الإمارات 🇦🇪</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact section" id="contact">
+    <div class="container contact-inner">
+      <div class="contact-info">
+        <div class="section-tag">Contact & Réservation</div>
+        <h2 class="section-title">Réservez votre<br/>voyage dès maintenant</h2>
+        <p>Remplissez le formulaire ou contactez-nous directement. Réponse garantie sous 30 minutes.</p>
+        <div class="contact-details">
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div>
+              <strong>Téléphone / WhatsApp</strong>
+              <a href="tel:+212600000000">+212 600 000 000</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📧</div>
+            <div>
+              <strong>Email</strong>
+              <a href="mailto:contact@maroctransfer.ma">contact@maroctransfer.ma</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <strong>Adresse</strong>
+              <span>Marrakech, Maroc<br/>Service disponible partout au Maroc</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">🕐</div>
+            <div>
+              <strong>Disponibilité</strong>
+              <span>24h/24 – 7j/7 – 365j/an</span>
+            </div>
+          </div>
+        </div>
+        <a href="https://wa.me/212600000000" class="btn btn-whatsapp-lg" target="_blank">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          Contacter sur WhatsApp
+        </a>
+      </div>
+      <div class="contact-form-wrap">
+        <form class="contact-form" id="contactForm">
+          <h3>Demande de réservation</h3>
+          <div class="form-group">
+            <label>Nom complet *</label>
+            <input type="text" placeholder="Votre nom" required />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Email *</label>
+              <input type="email" placeholder="votre@email.com" required />
+            </div>
+            <div class="form-group">
+              <label>Téléphone</label>
+              <input type="tel" placeholder="+33 6 00 00 00 00" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Type de service *</label>
+              <select required>
+                <option value="">Choisir...</option>
+                <option>Transfert aéroport</option>
+                <option>Circuit touristique</option>
+                <option>Excursion privée</option>
+                <option>Transport entreprise</option>
+                <option>Mariage / Événement</option>
+                <option>Groupe</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Date souhaitée</label>
+              <input type="date" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Détails de votre demande</label>
+            <textarea rows="4" placeholder="Décrivez votre itinéraire, nombre de personnes, besoins particuliers..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            Envoyer la demande →
+          </button>
+          <p class="form-note">✓ Réponse sous 30 minutes · ✓ Devis gratuit · ✓ Sans engagement</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="logo logo-white">
+          <span class="logo-icon">🚗</span>
+          <span class="logo-text">Maroc<strong>Transfer</strong></span>
+        </a>
+        <p>Votre partenaire de confiance pour un transport touristique premium au Maroc. Disponible 24h/24, 365 jours par an.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">in</a>
+          <a href="#" aria-label="TripAdvisor">T</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Transfert aéroport</a></li>
+          <li><a href="#services">Circuits touristiques</a></li>
+          <li><a href="#services">Excursions privées</a></li>
+          <li><a href="#services">Transport entreprise</a></li>
+          <li><a href="#services">Mariages & événements</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Destinations</h4>
+        <ul>
+          <li><a href="#destinations">Marrakech</a></li>
+          <li><a href="#destinations">Fès & Meknès</a></li>
+          <li><a href="#destinations">Désert du Sahara</a></li>
+          <li><a href="#destinations">Chefchaouen</a></li>
+          <li><a href="#destinations">Agadir & Essaouira</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+212600000000">+212 600 000 000</a></li>
+          <li><a href="mailto:contact@maroctransfer.ma">contact@maroctransfer.ma</a></li>
+          <li><span>Marrakech, Maroc</span></li>
+          <li><span>Disponible 24h/24</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2024 MarocTransfer – Tous droits réservés</p>
+        <p>Transport Touristique Premium au Maroc</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float Button -->
+  <a href="https://wa.me/212600000000" class="whatsapp-float" target="_blank" aria-label="WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white" width="30" height="30"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
